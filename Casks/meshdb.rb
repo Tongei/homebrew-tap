@@ -5,7 +5,7 @@ cask "meshdb" do
   sha256 arm:   "<ARM64_DMG_SHA256>",
          intel: "<X64_DMG_SHA256>"
 
-  url "https://github.com/Tongei/mesh-db/releases/download/v#{version}/MeshDB_#{version}_#{arch}.dmg"
+  url "https://github.com/Tongei/homebrew-tap/releases/download/v#{version}/MeshDB_#{version}_#{arch}.dmg"
   name "MeshDB"
   desc "Polyglot Desktop Database Manager for SQL and NoSQL"
   homepage "https://github.com/Tongei/mesh-db"
