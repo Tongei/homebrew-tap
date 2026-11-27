@@ -1,7 +1,7 @@
 cask "meshdb" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
+  version "0.2.0"
   sha256 arm:   "<ARM64_DMG_SHA256>",
          intel: "<X64_DMG_SHA256>"
 
