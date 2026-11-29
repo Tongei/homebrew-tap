@@ -1,9 +1,9 @@
 cask "meshdb" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.2"
-  sha256 arm:   "062230f3ed9cd39b3eda60ba84aad2b24a93dc483cec5313ac1f7bc6cb2a7293",
-         intel: "c2d4a91b367e673d73f164eeceb4ac335312c17ee3ec55e899ebd20efb2fc582"
+  version "0.3.3"
+  sha256 arm:   "0e21b5e55ad2440d8dc33285a8d643f292bb1d4cf6fa01720dbf8c8b606075b2",
+         intel: "7778b62b6a4d46feffc92fe23e938268bd3c4a74506fef175e55a34531f47372"
 
   url "https://github.com/Tongei/homebrew-tap/releases/download/v#{version}/MeshDB_#{version}_#{arch}.dmg"
   name "MeshDB"
